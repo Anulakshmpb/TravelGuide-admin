@@ -1,0 +1,10 @@
+Button:hover{
+background-color: rgb(137, 197, 215);
+border-radius: 20px;
+}
+Button{
+   color: black;
+}
+#root {
+  width: 100%;
+}
